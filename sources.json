@@ -5,12 +5,11 @@
       "name": "Yle",
       "home": "https://yle.fi/uutiset",
       "use": [
-        "title",
-        "lead"
+        "title"
       ],
       "enabled": true,
-      "feeds": [
-        "https://feeds.yle.fi/uutiset/v1/majorHeadlines/YLE_UUTISET.rss"
+      "pages": [
+        "https://yle.fi/uutiset"
       ]
     },
     {
@@ -18,12 +17,11 @@
       "name": "Yle Selkouutiset",
       "home": "https://yle.fi/selkouutiset",
       "use": [
-        "title",
-        "lead"
+        "title"
       ],
       "enabled": true,
-      "feeds": [
-        "https://feeds.yle.fi/uutiset/v1/recent.rss?publisherIds=YLE_SELKOUUTISET"
+      "pages": [
+        "https://yle.fi/selkouutiset"
       ]
     },
     {
@@ -31,12 +29,11 @@
       "name": "Aamulehti",
       "home": "https://www.aamulehti.fi",
       "use": [
-        "title",
-        "lead"
+        "title"
       ],
       "enabled": true,
-      "feeds": [
-        "https://www.aamulehti.fi/rss/uutiset.xml"
+      "pages": [
+        "https://www.aamulehti.fi"
       ]
     },
     {
@@ -47,8 +44,8 @@
         "title"
       ],
       "enabled": true,
-      "feeds": [
-        "https://www.hs.fi/rss/tuoreimmat.xml"
+      "pages": [
+        "https://www.hs.fi"
       ]
     },
     {
@@ -59,8 +56,8 @@
         "title"
       ],
       "enabled": true,
-      "feeds": [
-        "https://www.hs.fi/rss/kulttuuri.xml"
+      "pages": [
+        "https://www.hs.fi/kulttuuri"
       ]
     },
     {
@@ -68,12 +65,11 @@
       "name": "Ilta-Sanomat",
       "home": "https://www.is.fi",
       "use": [
-        "title",
-        "lead"
+        "title"
       ],
       "enabled": true,
-      "feeds": [
-        "https://www.is.fi/rss/tuoreimmat.xml"
+      "pages": [
+        "https://www.is.fi"
       ]
     },
     {
@@ -81,12 +77,11 @@
       "name": "Episodi",
       "home": "https://www.episodi.fi",
       "use": [
-        "title",
-        "lead"
+        "title"
       ],
       "enabled": true,
-      "feeds": [
-        "https://www.episodi.fi/rss"
+      "pages": [
+        "https://www.episodi.fi"
       ]
     },
     {
@@ -94,12 +89,11 @@
       "name": "Anna",
       "home": "https://www.anna.fi",
       "use": [
-        "title",
-        "lead"
+        "title"
       ],
       "enabled": true,
-      "feeds": [
-        "https://www.anna.fi/rss"
+      "pages": [
+        "https://www.anna.fi"
       ]
     },
     {
@@ -107,12 +101,11 @@
       "name": "Me Naiset",
       "home": "https://www.menaiset.fi",
       "use": [
-        "title",
-        "lead"
+        "title"
       ],
       "enabled": true,
-      "feeds": [
-        "https://www.menaiset.fi/rss"
+      "pages": [
+        "https://www.menaiset.fi"
       ]
     },
     {
@@ -122,9 +115,10 @@
       "use": [
         "title"
       ],
-      "enabled": false,
-      "feeds": [],
-      "_note": "Aggregator that republishes other outlets; disabled. Use the primary sources listed above."
+      "enabled": true,
+      "pages": [
+        "https://www.ampparit.com"
+      ]
     }
   ]
 }
