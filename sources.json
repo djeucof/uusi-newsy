@@ -1,0 +1,130 @@
+{
+  "sources": [
+    {
+      "id": "yle",
+      "name": "Yle",
+      "home": "https://yle.fi/uutiset",
+      "use": [
+        "title",
+        "lead"
+      ],
+      "enabled": true,
+      "feeds": [
+        "https://feeds.yle.fi/uutiset/v1/majorHeadlines/YLE_UUTISET.rss"
+      ]
+    },
+    {
+      "id": "yle-selko",
+      "name": "Yle Selkouutiset",
+      "home": "https://yle.fi/selkouutiset",
+      "use": [
+        "title",
+        "lead"
+      ],
+      "enabled": true,
+      "feeds": [
+        "https://feeds.yle.fi/uutiset/v1/recent.rss?publisherIds=YLE_SELKOUUTISET"
+      ]
+    },
+    {
+      "id": "aamulehti",
+      "name": "Aamulehti",
+      "home": "https://www.aamulehti.fi",
+      "use": [
+        "title",
+        "lead"
+      ],
+      "enabled": true,
+      "feeds": [
+        "https://www.aamulehti.fi/rss/uutiset.xml"
+      ]
+    },
+    {
+      "id": "hs",
+      "name": "Helsingin Sanomat",
+      "home": "https://www.hs.fi",
+      "use": [
+        "title"
+      ],
+      "enabled": true,
+      "feeds": [
+        "https://www.hs.fi/rss/tuoreimmat.xml"
+      ]
+    },
+    {
+      "id": "hs-kulttuuri",
+      "name": "HS Kulttuuri",
+      "home": "https://www.hs.fi/kulttuuri",
+      "use": [
+        "title"
+      ],
+      "enabled": true,
+      "feeds": [
+        "https://www.hs.fi/rss/kulttuuri.xml"
+      ]
+    },
+    {
+      "id": "is",
+      "name": "Ilta-Sanomat",
+      "home": "https://www.is.fi",
+      "use": [
+        "title",
+        "lead"
+      ],
+      "enabled": true,
+      "feeds": [
+        "https://www.is.fi/rss/tuoreimmat.xml"
+      ]
+    },
+    {
+      "id": "episodi",
+      "name": "Episodi",
+      "home": "https://www.episodi.fi",
+      "use": [
+        "title",
+        "lead"
+      ],
+      "enabled": true,
+      "feeds": [
+        "https://www.episodi.fi/rss"
+      ]
+    },
+    {
+      "id": "anna",
+      "name": "Anna",
+      "home": "https://www.anna.fi",
+      "use": [
+        "title",
+        "lead"
+      ],
+      "enabled": true,
+      "feeds": [
+        "https://www.anna.fi/rss"
+      ]
+    },
+    {
+      "id": "menaiset",
+      "name": "Me Naiset",
+      "home": "https://www.menaiset.fi",
+      "use": [
+        "title",
+        "lead"
+      ],
+      "enabled": true,
+      "feeds": [
+        "https://www.menaiset.fi/rss"
+      ]
+    },
+    {
+      "id": "ampparit",
+      "name": "Ampparit",
+      "home": "https://www.ampparit.com",
+      "use": [
+        "title"
+      ],
+      "enabled": false,
+      "feeds": [],
+      "_note": "Aggregator that republishes other outlets; disabled. Use the primary sources listed above."
+    }
+  ]
+}
